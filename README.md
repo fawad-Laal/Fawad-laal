@@ -1,15 +1,16 @@
 # Fawad Hussain Syed
 
-AI Systems Architect | Software Engineer | Agentic AI, GraphRAG & Private AI Infrastructure  
+AI Systems Architect | Software Engineer | United Nations Humanitarian Affairs  
+Agentic AI, GraphRAG & Private AI Infrastructure  
 Geneva, Switzerland
 
 ---
 
-I am a Geneva-based software engineer and AI systems architect building intelligent systems, autonomous agents, knowledge infrastructure and decision-support platforms.
+I am a Geneva-based software engineer, AI systems architect and United Nations humanitarian affairs professional building intelligent systems, autonomous agents, knowledge infrastructure and decision-support platforms.
 
 My work spans GraphRAG, agent orchestration, persistent memory, local LLM inference, data engineering and scalable backend architecture. I build across the full stack, from research and system design to implementation, testing and deployment.
 
-Alongside my institutional work, I develop independent software products and explore practical applications of AI, with a particular interest in privacy, reliability and infrastructure independence.
+Alongside my work with the United Nations, I develop independent software products and explore practical applications of AI, with a particular interest in privacy, reliability and infrastructure independence.
 
 **Build. Test. Measure. Improve.**
 
