@@ -1,37 +1,37 @@
 # Fawad Hussain Syed
 
-AI Systems Architect | Humanitarian Technology  
+AI Systems Architect | Software Engineer | Agentic AI, GraphRAG & Private AI Infrastructure  
 Geneva, Switzerland
 
 ---
 
-I design and build scalable AI-driven systems for complex decision environments.
+I am a Geneva-based software engineer and AI systems architect building intelligent systems, autonomous agents, knowledge infrastructure and decision-support platforms.
 
-My work operates at the intersection of:
-- Artificial Intelligence
-- Humanitarian and human rights operations
-- Analytical infrastructure
-- Scalable backend systems
+My work spans GraphRAG, agent orchestration, persistent memory, local LLM inference, data engineering and scalable backend architecture. I build across the full stack, from research and system design to implementation, testing and deployment.
 
-Focused on applied large language models, structured data pipelines, and operational decision-support platforms.
+Alongside my institutional work, I develop independent software products and explore practical applications of AI, with a particular interest in privacy, reliability and infrastructure independence.
+
+**Build. Test. Measure. Improve.**
 
 ---
 
-## Core Competencies
+## Engineering Focus
 
-AI System Architecture  
-Backend & Platform Design  
-Applied LLM Systems  
-Humanitarian Analytics  
-Cloud & Data Infrastructure  
+- AI systems architecture and applied LLM systems
+- Agentic workflows and autonomous software tooling
+- GraphRAG, knowledge graphs and retrieval infrastructure
+- Persistent memory and stateful intelligent systems
+- Local inference and private AI infrastructure
+- Backend platforms, APIs and data engineering
+- Humanitarian intelligence and decision-support systems
 
 ---
 
-## Current Focus
+## How I Work
 
-Architecting AI systems that translate complex information into structured, decision-grade intelligence.  
-Designing scalable platforms for institutional analysis and operational foresight.  
-Advancing responsible AI deployment in high-stakes environments.
+I turn complex operational problems into practical, measurable software. My approach combines systems thinking, hands-on engineering and iterative validation—from problem definition and architecture through implementation, testing and deployment.
+
+I am especially interested in building intelligent systems that are reliable, transparent, privacy-conscious and useful in real-world environments.
 
 ---
 
@@ -46,6 +46,3 @@ Advancing responsible AI deployment in high-stakes environments.
 ---
 
 [fawadhs.dev](https://fawadhs.dev/)
-
-fawad@fawadhs.dev
-
