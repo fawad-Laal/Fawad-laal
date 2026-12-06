@@ -27,14 +27,4 @@ Alongside my institutional work, I develop independent software products, open-s
 - Backend systems and APIs
 - Humanitarian analysis and operational decision support
 
----
-
-## Public Work
-
-- [Services](https://fawadhs.dev/services)
-- [Case studies](https://fawadhs.dev/case-studies)
-- [Blog](https://fawadhs.dev/blog)
-- [Preflight tools](https://tools.fawadhs.dev/): browser-based image and spreadsheet tools
-- [Shop](https://fawadhs.dev/shop)
-
 [Personal website](https://fawadhs.dev/)
