@@ -1,13 +1,22 @@
 # Fawad Hussain Syed
 
-Software Engineer | AI and Data Systems | Humanitarian Affairs  
+Technology and Humanitarian Affairs Professional  
+Artificial Intelligence | Software Engineering | Humanitarian Intelligence  
 Geneva, Switzerland
 
 ---
 
-I work in United Nations humanitarian affairs and develop software focused on artificial intelligence, data and decision-support systems.
+I am a technology and humanitarian affairs professional working at the intersection of artificial intelligence, software engineering, humanitarian intelligence and strategic decision-making.
 
-My technical interests include:
+With over two decades of professional experience across the United Nations and the private sector, I combine institutional knowledge with hands-on engineering capabilities. My work focuses on converting complex operational problems into practical, scalable technology solutions.
+
+I currently serve with the United Nations Office for the Coordination of Humanitarian Affairs (OCHA) in Geneva, where I coordinate humanitarian assessment and analysis activities and lead work on artificial intelligence and advanced analytics.
+
+Alongside my institutional work, I develop independent software products, open-source technologies and privacy-focused AI solutions.
+
+---
+
+## Technical Interests
 
 - AI system architecture and applied LLMs
 - Agent orchestration and workflow automation
@@ -15,9 +24,7 @@ My technical interests include:
 - Persistent memory for AI systems
 - Local LLM inference and private AI infrastructure
 - Backend systems, APIs and data engineering
-- Humanitarian analysis and operational decision support
-
-I also develop independent software projects and provide services in automation, data analytics, web development and ecommerce.
+- Humanitarian intelligence and operational decision support
 
 ---
 
