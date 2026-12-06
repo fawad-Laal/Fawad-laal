@@ -1,49 +1,32 @@
 # Fawad Hussain Syed
 
-AI Systems Architect | Software Engineer | United Nations Humanitarian Affairs  
-Agentic AI, GraphRAG & Private AI Infrastructure  
+Software Engineer | AI Systems Architect | United Nations Humanitarian Affairs  
 Geneva, Switzerland
 
 ---
 
-I am a Geneva-based software engineer, AI systems architect and United Nations humanitarian affairs professional building intelligent systems, autonomous agents, knowledge infrastructure and decision-support platforms.
+I work in United Nations humanitarian affairs and develop software focused on artificial intelligence, data and decision-support systems.
 
-My work spans GraphRAG, agent orchestration, persistent memory, local LLM inference, data engineering and scalable backend architecture. I build across the full stack, from research and system design to implementation, testing and deployment.
+My technical interests include:
 
-Alongside my work with the United Nations, I develop independent software products and explore practical applications of AI, with a particular interest in privacy, reliability and infrastructure independence.
+- AI system architecture and applied LLMs
+- Agent orchestration and workflow automation
+- GraphRAG, knowledge graphs and information retrieval
+- Persistent memory for AI systems
+- Local LLM inference and private AI infrastructure
+- Backend systems, APIs and data engineering
+- Humanitarian analysis and operational decision support
 
-**Build. Test. Measure. Improve.**
-
----
-
-## Engineering Focus
-
-- AI systems architecture and applied LLM systems
-- Agentic workflows and autonomous software tooling
-- GraphRAG, knowledge graphs and retrieval infrastructure
-- Persistent memory and stateful intelligent systems
-- Local inference and private AI infrastructure
-- Backend platforms, APIs and data engineering
-- Humanitarian intelligence and decision-support systems
+I also develop independent software projects and provide services in automation, data analytics, web development and ecommerce.
 
 ---
 
-## How I Work
+## Public Work
 
-I turn complex operational problems into practical, measurable software. My approach combines systems thinking, hands-on engineering and iterative validation—from problem definition and architecture through implementation, testing and deployment.
-
-I am especially interested in building intelligent systems that are reliable, transparent, privacy-conscious and useful in real-world environments.
-
----
-
-## Find my work
-
-- [Services](https://fawadhs.dev/services): automation, ecommerce optimisation, data analytics and web development
+- [Services](https://fawadhs.dev/services)
 - [Case studies](https://fawadhs.dev/case-studies)
 - [Blog](https://fawadhs.dev/blog)
-- [Preflight tools](https://tools.fawadhs.dev/): image and spreadsheet tools that run in your browser
+- [Preflight tools](https://tools.fawadhs.dev/): browser-based image and spreadsheet tools
 - [Shop](https://fawadhs.dev/shop)
 
----
-
-[fawadhs.dev](https://fawadhs.dev/)
+[Personal website](https://fawadhs.dev/)
