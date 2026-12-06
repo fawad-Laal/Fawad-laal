@@ -1,12 +1,12 @@
 # Fawad Hussain Syed
 
 Technology and Humanitarian Affairs Professional  
-Artificial Intelligence | Software Engineering | Humanitarian Intelligence  
+Artificial Intelligence | Software Engineering | Humanitarian Analysis  
 Geneva, Switzerland
 
 ---
 
-I am a technology and humanitarian affairs professional working at the intersection of artificial intelligence, software engineering, humanitarian intelligence and strategic decision-making.
+I am a technology and humanitarian affairs professional working at the intersection of artificial intelligence, software engineering, humanitarian analysis and strategic decision-making.
 
 With over two decades of professional experience across the United Nations and the private sector, I combine institutional knowledge with hands-on engineering capabilities. My work focuses on converting complex operational problems into practical, scalable technology solutions.
 
@@ -24,7 +24,7 @@ Alongside my institutional work, I develop independent software products, open-s
 - Persistent memory for AI systems
 - Local LLM inference and private AI infrastructure
 - Backend systems, APIs and data engineering
-- Humanitarian intelligence and operational decision support
+- Humanitarian analysis and operational decision support
 
 ---
 
