@@ -1,6 +1,6 @@
 # Fawad Hussain Syed
 
-Software Engineer | AI Systems Architect | United Nations Humanitarian Affairs  
+Software Engineer | AI and Data Systems | Humanitarian Affairs  
 Geneva, Switzerland
 
 ---
