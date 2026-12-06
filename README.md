@@ -23,7 +23,8 @@ Alongside my institutional work, I develop independent software products, open-s
 - GraphRAG, knowledge graphs and information retrieval
 - Persistent memory for AI systems
 - Local LLM inference and private AI infrastructure
-- Backend systems, APIs and data engineering
+- Data collection, integration and engineering
+- Backend systems and APIs
 - Humanitarian analysis and operational decision support
 
 ---
